@@ -1,0 +1,19 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background: #1a1a1a;
+  color: white;
+}
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+}
+.links a { color: white; }
+.links a:global(.active) { color: #f2a900; }
+@media (max-width: 600px) {
+  .navbar { flex-direction: column; gap: 0.5rem; }
+}
